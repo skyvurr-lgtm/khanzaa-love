@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#21132f">
+<title>For Khanzaa 🤍</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;min-height:100svh;padding:25px 15px;
+ display:flex;align-items:center;justify-content:center;
+ color:#fff5fb;font-family:Georgia,serif;text-align:center;
+ background:radial-gradient(circle at top,#63356d,#24152f 55%,#100b1d);
+ overflow-x:hidden;
+}
+.stars{position:fixed;inset:0;pointer-events:none;
+ background-image:radial-gradient(2px 2px at 20% 20%,#fff,transparent),
+ radial-gradient(2px 2px at 80% 40%,#ffd3ed,transparent),
+ radial-gradient(1px 1px at 40% 80%,#fff,transparent);
+ background-size:170px 170px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.3}}
+.container{width:100%;max-width:590px;position:relative;z-index:1;
+ padding-bottom:20px;animation:appear 1.2s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.small{font:11px Arial,sans-serif;letter-spacing:4px;color:#eac9fa}
+h1{font-size:clamp(32px,8vw,48px);font-weight:normal;margin:15px 0}
+.subtitle{font:13px Arial,sans-serif;color:#e9d5ef}
+.heartbox{height:220px;display:flex;align-items:center;justify-content:center;position:relative}
+.heart{width:105px;height:105px;position:relative;
+ transform:rotate(-45deg);background:linear-gradient(135deg,#ffb3d4,#ec579d);
+ animation:pulse 1.6s ease-in-out infinite;
+ filter:drop-shadow(0 0 22px #ff83c5)}
+.heart:before,.heart:after{content:"";position:absolute;width:105px;height:105px;
+ border-radius:50%;background:inherit}
+.heart:before{top:-52px;left:0}
+.heart:after{left:52px;top:0}
+@keyframes pulse{50%{transform:rotate(-45deg) scale(1.12)}}
+.hearttext{position:absolute;font:11px Arial,sans-serif;
+ letter-spacing:2px;z-index:2;text-shadow:0 1px 8px #a52b68}
+.card{padding:24px 20px;border:1px solid #ffffff35;border-radius:24px;
+ background:rgba(255,255,255,.09);
+ -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+ box-shadow:0 15px 45px rgba(0,0,0,.25);text-align:left}
+h2{text-align:center;color:#ffc5df;font-weight:normal}
+.message{font-size:15px;line-height:1.85;white-space:pre-line}
+.sign{text-align:center;color:#ffc5df}
+button{margin-top:22px;padding:15px 22px;border:1px solid #ffffff55;
+ border-radius:30px;background:linear-gradient(100deg,#ff91bd,#c29aff);
+ color:#28112f;font-weight:bold;letter-spacing:1px;cursor:pointer;
+ -webkit-appearance:none;appearance:none}
+#secret{display:none;margin-top:22px;line-height:1.8;color:#ffe0ef;animation:appear .8s ease}
+footer{margin-top:25px;font:10px Arial,sans-serif;letter-spacing:3px;color:#d5b9e6}
+@media(max-width:380px){.card{padding:20px 16px}.message{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main class="container">
+ <div class="small">A LITTLE UNIVERSE MADE FOR YOU</div>
+ <h1>For Khanzaa 🤍</h1>
+ <p class="subtitle">If my heart could speak, it would say your name.</p>
+
+ <div class="heartbox">
+  <div class="heart"></div>
+  <div class="hearttext">MY HEART</div>
+ </div>
+
+ <section class="card">
+  <h2>Inside My Heart 🫀</h2>
+  <div class="message">Khanzaaaa, 🥺🤍
+
+Enikk ninne ethra ishtamaannenn parayaan orupaad vaakkukal undaavum, pakshe athonnum ente feelings muzhuvan explain cheyyaan mathiyaavilla.
+
+Ninte cheriya santhoshangal polum enikk valare valuthaanu. Nee happy aayirikkumbol enikkum santhosham thonnum. Nee silent aavumbol entha pattiyathenn ariyaan thonnum. Nee tired aavumbol ellam kurach neram marannu rest edukkanam enn parayaan thonnum.
+
+Ninte smile maathramalla, ninte sadnessum fears-um imperfections-um okke manassilaakki accept cheyyaan aanu enikk ishtam.
+
+Ninakk ella kaaryangalum ottakk handle cheyyendi vararuth. Ninte dreams achieve cheyyumbol ettavum kooduthal happy aavunna oral aayi njan undaavanam. Nee perfect aavanamenn njan aagrahikkunnilla; nee nee aayirunnaal mathi.
+
+Ee distance enikk orupaad miss cheyyikkunnund. Pakshe oru divasam Insha Allah, ninne kaanaan vendi days count cheyyendi varatha oru life namukk undaavum.
+
+Ninte aduth irunnu ninte cheriya cheriya stories kelkkanam, ninne chirippikkanam, ninte dreams-ne support cheyyanam. Ente favourite future memory athaayirikkum. 🥹</div>
+  <p class="sign">With all my love and care 🤍</p>
+ </section>
+
+ <button type="button" onclick="showSecret()">OPEN YOUR LITTLE SURPRISE ✨</button>
+ <div id="secret">
+  Please take care of yourself, Khanzaa. Ninte happinessum peace-um enikk valare important aanu. Insha Allah, one day nammal ee distance-ne oru beautiful memory aayi orkkum. I love you so much! 😭🫀🤍
+ </div>
+ <footer>MADE WITH LOVE · JUST FOR YOU</footer>
+</main>
+<script>
+function showSecret(){
+ document.getElementById("secret").style.display="block";
+ document.querySelector("button").textContent="YOU ARE SO SPECIAL 🤍";
+}
+</script>
+</body>
+</html>
